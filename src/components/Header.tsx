@@ -42,7 +42,7 @@ const Header = () => {
             <a href="#servicos" className="text-wl-blue font-medium hover:text-wl-yellow transition-colors">Serviços</a>
             <a href="#contato" className="text-wl-blue font-medium hover:text-wl-yellow transition-colors">Contato</a>
             <Button className="bg-wl-blue text-white hover:bg-wl-yellow hover:text-wl-blue transition-all">
-              <a href="https://wa.me/5599557123" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/555599557123" target="_blank" rel="noopener noreferrer">
                 Fale Conosco
               </a>
             </Button>
@@ -85,7 +85,7 @@ const Header = () => {
                 Contato
               </a>
               <Button className="bg-wl-blue text-white hover:bg-wl-yellow hover:text-wl-blue transition-all w-full">
-                <a href="https://wa.me/5599557123" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/555599557123" target="_blank" rel="noopener noreferrer">
                   Fale Conosco
                 </a>
               </Button>

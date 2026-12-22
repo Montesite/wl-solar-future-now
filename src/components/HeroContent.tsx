@@ -22,7 +22,7 @@ const HeroContent = () => {
               <a href="#servicos">Nossos Serviços</a>
             </Button>
             <Button className="bg-wl-blue text-white hover:bg-wl-yellow hover:text-wl-blue transition-all text-lg px-8 py-6">
-              <a href="https://wa.me/5599557123" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/555599557123" target="_blank" rel="noopener noreferrer">
                 Solicitar Orçamento
               </a>
             </Button>

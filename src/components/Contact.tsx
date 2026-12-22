@@ -28,13 +28,13 @@ const Contact = () => {
               <h4 className="font-semibold mb-2 text-wl-blue">Telefones</h4>
               <div className="space-y-1">
                 <a 
-                  href="tel:5596527090" 
+                  href="tel:+555596527090" 
                   className="block text-gray-700 hover:text-wl-blue transition-colors"
                 >
                   (55) 9652-7090
                 </a>
                 <a 
-                  href="tel:5599557123" 
+                  href="tel:+555599557123" 
                   className="block text-gray-700 hover:text-wl-blue transition-colors"
                 >
                   (55) 9955-7123
